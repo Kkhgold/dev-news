@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-30",
+  "weekday": "월요일",
+  "picks": [
+    "NIS2 규제 탓에 월 1유로 메일함 출시 보류한 사연 (HN 1위 607점·긱뉴스)",
+    "Antigravity CLI 커스텀 에이전트 쿼터 4배 소모, 구글 \"의도된 것\" (HN 582점)",
+    "미 연방 사건 4건, 9억 7,400만 달러 규모 Nvidia 칩 중국 유입 (긱뉴스)"
+  ],
+  "items": [
+    {
+      "src": "HN+GN",
+      "title": "Why I can't sell you a €1 email inbox",
+      "ko": "내가 월 1유로짜리 이메일 사서함을 팔 수 없는 이유",
+      "tag": "정책",
+      "url": "https://news.ycombinator.com/item?id=50690685",
+      "score": 607,
+      "sum": [
+        "Magic Pages 운영자의 경험 글 (원문 403, 긱뉴스 요약 기준)",
+        "유럽 서버 월 €1 메일함 개발, 설문 23명이 €1~3 지불 의향",
+        "오스트리아 해석상 메일은 규모 무관 NIS2 대상, 전사 적용",
+        "고객 있는 EU 25개국 등록 필요, 벌금 최대 €700만, 출시 보류"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "ko": "Antigravity ACP 커스텀 에이전트, 토큰당 쿼터 4배 소모",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50686688",
+      "score": 582,
+      "sum": [
+        "GitHub 버그 리포트, 1.5.17에서 --agent 사용 시 발생",
+        "1.5.16 대비 Gemini 주간·5시간 쿼터 정확히 4.00배 소모",
+        "기본 에이전트는 두 버전 간 소모량 차이 없음",
+        "구글 측 \"회귀 아닌 의도된 과금\" 답변에 👎 485개"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Your family should have a shared two-factor authentication code",
+      "ko": "가족끼리 공유하는 2단계 인증 코드를 만들어라",
+      "tag": "보안",
+      "url": "https://news.ycombinator.com/item?id=50687538",
+      "score": 334,
+      "sum": [
+        "테렌스 이든의 개인 블로그 제안·사용법 글",
+        "가족이 같은 TOTP QR을 스캔해 본인 확인용 코드 공유",
+        "통화 시 코드 앞 3자리·뒤 3자리를 나눠 물어 확인",
+        "브라우저 생성기 MIT 공개, 기기 탈취·강요 등 한계 5가지 명시"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "ko": "작가들 \"Nvidia가 해적판 책을 시딩하고 Adobe와 공유\" 주장",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50689389",
+      "score": 287,
+      "sum": [
+        "TorrentFreak 보도, 집단소송 2차 수정 소장의 주장",
+        "Anna's Archive·LibGen 등에서 aria2c로 책 다운로드 주장",
+        "업로드를 끄지 않아 시딩, 2.5억 쪽 PDF 추출 Adobe 공유 주장",
+        "판사는 기각 신청 거부, Nvidia 답변은 12월 예정"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "ko": "카운터스트라이크 서핑 뒤의 수학",
+      "tag": "게임",
+      "url": "https://news.ycombinator.com/item?id=50665337",
+      "score": 270,
+      "sum": [
+        "Andrew Healey의 Source 엔진 이동 물리 해설 블로그",
+        "공중 목표 속도 30u/s, 45.57°보다 가파르면 지면 아님",
+        "66틱 약 68°, 100틱 약 75°까지 램프 유지 가능",
+        "직접 만든 봇이 surf_leet 맵 19.47초, 세계기록보다 약 1.3초 느림"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "If you want failover to work well, use it often",
+      "ko": "페일오버가 잘 되길 원한다면 자주 써라",
+      "tag": "인프라",
+      "url": "https://news.ycombinator.com/item?id=50689816",
+      "score": 264,
+      "sum": [
+        "Benjamin Cane의 신뢰성 관련 개인 에세이",
+        "대기 환경은 오래된 DB 연결·만료된 자격증명을 놓치기 쉬움",
+        "액티브-액티브도 단일 환경 전환 시 용량 문제 남음",
+        "배포 때마다 트래픽 이동해 페일오버 상시 검증 권장"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "미 연방 사건 4건으로 드러난 9억 7,400만 달러 규모 Nvidia 칩과 서버의 중국 유입 경로",
+      "ko": "미 연방 사건 4건으로 드러난 9억 7,400만 달러 규모 Nvidia 칩 중국 유입 경로",
+      "tag": "하드웨어",
+      "url": "https://news.hada.io/topic?id=38086",
+      "score": 0,
+      "sum": [
+        "2025년 11월부터 공개된 미 밀수 사건 4건 합계 약 9.74억 달러",
+        "최대 건은 B200/H200 서버 5.1억 달러가 동남아 경유 유입 혐의",
+        "11명 기소·2명 유죄 인정, 수출통제법 위반 최대 20년형",
+        "젠슨 황 12월 3일 상원 은행위 증언 예정"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "공개 접근 가능한 데이터베이스에서 약 20억 건의 인증 정보 노출",
+      "ko": "공개 DB에서 약 20억 건의 인증 정보 노출",
+      "tag": "보안",
+      "url": "https://news.hada.io/topic?id=38083",
+      "score": 0,
+      "sum": [
+        "ExpressVPN 연구 글 요약, 무방비 DB에 약 20억 건 노출",
+        "이메일·비밀번호·쿠키·세션 토큰, 8,471개 폴더 평문 저장",
+        "같은 연구자의 이전 1억 4,900만 건 노출보다 13배 이상",
+        "소유자 미확인, 통보 며칠 뒤 차단, 중복 포함돼 피해자 수와 다름"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
+      "ko": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
+      "tag": "에세이",
+      "url": "https://news.hada.io/topic?id=38084",
+      "score": 0,
+      "sum": [
+        "codevoid.net 저자의 전망 에세이 (예측이지 데이터 아님)",
+        "Claude Apps 등으로 5명 미만용 개인 SW 진입장벽 사실상 0",
+        "기업 SW는 '소프트웨어 공장'으로 대체될 것이라 주장",
+        "직업으로서 SW 엔지니어 개념은 사라질 것이라 예측"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "Snap이 존나 싫다",
+      "ko": "Snap이 존나 싫다",
+      "tag": "리눅스",
+      "url": "https://news.hada.io/topic?id=38085",
+      "score": 0,
+      "sum": [
+        "Ubuntu Snap 패키지를 비판하는 사이트 링크 글 (비속어 제목)",
+        "긱뉴스 본문 요약 없음, 내용은 HN 댓글 의견 위주",
+        "자동 업데이트로 원격 기기 SSH 설정이 날아갔다는 경험담",
+        "Debian·Fedora·Mint 등으로 옮겼다는 댓글 다수"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "Show GN: 연말에 선물 못 받을까 봐 만든 크리스마스 선물 주고받기 사이트",
+      "ko": "Show GN: 크리스마스 선물 주고받기 사이트",
+      "tag": "재미",
+      "url": "https://news.hada.io/topic?id=38082",
+      "score": 0,
+      "sum": [
+        "Show GN 개인 프로젝트 소개 글",
+        "트리를 만들고 링크 공유하면 친구가 선물·편지 전달",
+        "받는 사람에게 미리 선물을 보내는 것도 가능",
+        "작성자가 불편한 점 피드백 요청"
+      ]
+    }
+  ]
+}
