@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-01",
+  "weekday": "화요일",
+  "picks": [
+    "Nvidia GPU용 clean-room 오픈소스 Rust 커널 드라이버 공개 (HN 1위 767점)",
+    "Anthropic 암호해독 성과 예고, 논문 제목 유출 트윗 (HN 491점)",
+    "다리오 아모데이 에세이: 차세대 모델 사전학습 최소 6주 지연 (HN 331점)"
+  ],
+  "items": [
+    {
+      "src": "HN",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "ko": "Nvdriver: Nvidia GPU용 clean-room 오픈소스 Rust 리눅스 커널 드라이버",
+      "tag": "리눅스",
+      "url": "https://news.ycombinator.com/item?id=50698903",
+      "score": 767,
+      "sum": [
+        "GitHub 저장소 README, no_std Rust 커널 모듈 nvidia_rs.ko",
+        "V100 HBM2 클럭 877.5→1107MHz, 대역폭 +26.2% 주장",
+        "8×V100 실물에서 CUDA 패리티 77/77, 독점 580.178.04 대비",
+        "비-Volta GPU는 실물 검증 대기, Tegra SoC 미지원"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "ko": "Anthropic 암호해독 성과, 논문 제목 유출",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50701252",
+      "score": 491,
+      "sum": [
+        "X 트윗(원문 402로 막혀 미러로 확인), 본문은 논문 제목뿐",
+        "제목: 2의 거듭제곱 원분환 위 격자의 준다항 양자 알고리즘",
+        "인용한 암호학자 Nadim Kobeissi 트윗: 이번 주 발표 예정",
+        "Kobeissi \"Claude 프롬프팅으로 발견된 듯, RSA와는 무관\""
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "ko": "Gemini 4가 초기 가중치를 코드로 작성한 LLM을 만들었다",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50699217",
+      "score": 469,
+      "sum": [
+        "독립 연구자의 프리프린트 소개 페이지 (저자 주장 수치)",
+        "LLM이 쓴 프로그램이 코퍼스 통계로 가중치 97% 이상 채움",
+        "7.96GiB 희소 테이블 위에 103M 파라미터만 학습",
+        "보류 데이터 perplexity 46.4, 기준 모델 52.1"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "ko": "8년 만에 나온 Roc 0.1.0",
+      "tag": "언어",
+      "url": "https://news.ycombinator.com/item?id=50698834",
+      "score": 427,
+      "sum": [
+        "Richard Feldman 블로그의 첫 번호 릴리스 발표 글",
+        "설계는 2018년 시작, 첫 컴파일러 커밋은 2019년",
+        "컴파일러를 2025년 재작성 시작해 2026년 완료",
+        "roc-deflate, libdeflate 대비 중간값 2.6~8.9% 느림"
+      ]
+    },
+    {
+      "src": "HN+GN",
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "ko": "Heretic 개발자 Philip Emanuel Weidmann, 보팔에서 숨진 채 발견",
+      "tag": "사건",
+      "url": "https://news.ycombinator.com/item?id=50704546",
+      "score": 347,
+      "sum": [
+        "HN 원문(Reddit) 접근 막혀 긱뉴스 사건 보도 요약 기준",
+        "보팔 10년 거주 45세 독일인 IT 엔지니어, 자택서 발견",
+        "경찰은 부검·증거 검토 후 사인 확인 예정, 유서 없음",
+        "보도 본문엔 'Heretic' 언급 없고 제목에만 있음"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "We Must Pace the Frontier, Part 2",
+      "ko": "프론티어의 속도를 조절해야 한다 2부",
+      "tag": "정책",
+      "url": "https://news.ycombinator.com/item?id=50699609",
+      "score": 331,
+      "sum": [
+        "다리오 아모데이 개인 명의 정책 에세이, 9월 글의 후속",
+        "평가·감사·RSI 속도 제한 등 입법 원칙 5개 제시",
+        "RSI 대기기간 60~90일 초기안, 자사는 14일 실험",
+        "차세대 사전학습 최소 6주 지연, 보안 이슈 1.8만 건 수정"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "혼자 만든 웹 MMORPG가 누적 9만 시간을 넘기며 겪은 일들",
+      "ko": "혼자 만든 웹 MMORPG가 누적 9만 시간을 넘기며 겪은 일들",
+      "tag": "게임",
+      "url": "https://news.hada.io/topic?id=38155",
+      "score": 0,
+      "sum": [
+        "1인 개발 '모닥 온라인' 운영 회고 (개인 블로그)",
+        "8월 중순 오픈 후 누적 95,060시간, 최고 동접 239명",
+        "유튜브 쇼츠 광고 실질 CPI 8,000~10,000원까지 상승",
+        "11/8 장애로 25분 입장 불가, 최고 레벨 170→120 축소"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "British Airways, SSL 인증서 만료로 오늘 Wi-Fi 이용 불가",
+      "ko": "British Airways, SSL 인증서 만료로 오늘 Wi-Fi 이용 불가",
+      "tag": "보안",
+      "url": "https://news.hada.io/topic?id=38154",
+      "score": 0,
+      "sum": [
+        "Andrew J Scott의 X 게시물을 요약한 글",
+        "당일 BA 기내 Wi-Fi 불가, 원인으로 인증서 만료 지목",
+        "인증서는 나흘 전 만료, 해결엔 5분이면 된다고 주장",
+        "BA의 Starlink 전환에 안도감 표시"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "Behringer, 37년 만에 독일 개발센터 폐쇄",
+      "ko": "Behringer, 37년 만에 독일 개발센터 폐쇄",
+      "tag": "하드웨어",
+      "url": "https://news.hada.io/topic?id=38153",
+      "score": 0,
+      "sum": [
+        "해외 업계 뉴스 요약 (Amazona.de 입수 정보 기반)",
+        "독일 Willich 개발센터 폐쇄, 현지 전 직원 해고 통지",
+        "직원들 \"CEO가 사업 아닌 개인적 이유 들어\" 전언",
+        "Wing 믹싱 콘솔 개발자도 영향, 직원은 평의회 추진"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "DoorDash, 정확도 손실 없이 LLM 검색 비용 98% 절감",
+      "ko": "DoorDash, 정확도 손실 없이 LLM 검색 비용 98% 절감",
+      "tag": "AI",
+      "url": "https://news.hada.io/topic?id=38152",
+      "score": 0,
+      "sum": [
+        "DoorDash 엔지니어링 블로그 사례, 추론·검색 분리 DSG",
+        "캐시 적중률 6.2%→99.4%, 평균 지연 68% 감소",
+        "소매 검색 정확도 DSG 93.90% vs 내장 검색 93.40%",
+        "최신성 중요한 FreshQA에선 5개 모델 모두 내장 검색 우세"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "CrowdGPT - 커뮤니티가 함께 학습시키는 AI",
+      "ko": "CrowdGPT - 커뮤니티가 함께 학습시키는 AI",
+      "tag": "AI",
+      "url": "https://news.hada.io/topic?id=38151",
+      "score": 0,
+      "sum": [
+        "오픈소스 커뮤니티 프로젝트 소개 글",
+        "참여 기기가 10MB 데이터 조각 학습 후 델타만 전송",
+        "검증된 업데이트 평균 집계, 4시간마다 HF에 게시",
+        "Crowd-v1은 10억 파라미터, CPU 학습은 매우 느림"
+      ]
+    }
+  ]
+}
