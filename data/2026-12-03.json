@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-03",
+  "weekday": "목요일",
+  "picks": [
+    "NSA, 국가안보 시스템에 양자 내성 암호 즉각 전환 권고 (HN 1위 1494점)",
+    "구글 딥마인드, 항암 치료 발견용 생물 모델 CellGemma 공개 (HN 560점)",
+    "WireGuard 개발자, PQ 대응법 안내와 WireGuard v2 조사 착수 (HN 326점)"
+  ],
+  "items": [
+    {
+      "src": "HN+GN",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "ko": "NSA, 양자 내성 암호로 즉각 전환 권고",
+      "tag": "보안",
+      "url": "https://news.ycombinator.com/item?id=50730738",
+      "score": 1494,
+      "sum": [
+        "NSA 보도자료(원문 403, 긱뉴스 요약 기준), 권고문 12/1자",
+        "국가안보 시스템 소유·운영·공급자에 PQC 즉각 전환 권고",
+        "프런티어 AI 기업이 일부 현행 암호 관련 발견을 책임 공개",
+        "CNSA 2.0 우선, 의존성 목록→위험 평가→실행 3단계 제시"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "ko": "CellGemma: 새 항암 치료법 발견을 돕는 모델",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50726701",
+      "score": 560,
+      "sum": [
+        "구글 딥마인드 공식 발표, 세포의 약물 반응 예측 모델",
+        "Gemma 4 E4B 기반, 워크스테이션 GPU 1장에서 구동",
+        "인간 유전자 전용 토큰 약 2만 개, 세포를 '세포 문장'으로",
+        "자사 연구 32개 평가 모두 평균 상회한 유일 모델 주장"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "What to Make of the NSA Advisory",
+      "ko": "NSA 권고문을 어떻게 읽을 것인가",
+      "tag": "보안",
+      "url": "https://news.ycombinator.com/item?id=50734452",
+      "score": 447,
+      "sum": [
+        "Filippo Valsorda 개인 블로그 분석글, 급히 썼다고 밝힘",
+        "권고문은 EdDSA, P-384·P-521 외 타원곡선 점검 지시",
+        "하이브리드 키 교환은 RFC 10024(X25519MLKEM768) 따르라",
+        "저자 해석: P-256·Ed25519가 약해졌을 가능성 시사"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "ko": "Anthropic·OpenAI는 내부 비공개 모델을 공개해야 한다",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50735572",
+      "score": 437,
+      "sum": [
+        "Dwarkesh Patel의 의견 에세이",
+        "신모델 대기 기간 동안 최소 90일 공개 배포 의무화 제안",
+        "Anthropic은 14일 대기 기간을 약속했다고 언급",
+        "유출 문서 인용, Claude 사용량 약 1/3이 내부 사용 주장"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "ko": "양자 내성 WireGuard, WireGuard v2, AI 발견 등에 대해",
+      "tag": "보안",
+      "url": "https://news.ycombinator.com/item?id=50736464",
+      "score": 326,
+      "sum": [
+        "Jason Donenfeld의 WireGuard 메일링 리스트 글",
+        "256비트 사전 공유 키를 오프라인 공유하면 ChaCha20 수준",
+        "불가하면 터널 안 PQ 키 교환 결과를 PSK 슬롯에 넣으라",
+        "WireGuard v2 조사를 이미 시작했다고 밝힘"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "The end of freelance web development",
+      "ko": "프리랜서 웹 개발의 종말",
+      "tag": "커리어",
+      "url": "https://news.ycombinator.com/item?id=50732864",
+      "score": 292,
+      "sum": [
+        "17년 차 프리랜서의 개인 회고 블로그 (11/4 작성)",
+        "웹 개발 사업을 곧 접는다고 밝힘",
+        "Claude Code로 일-불 사전을 며칠 만에 제작, 예전엔 몇 주",
+        "몇 달 만에 프리랜서 웹 개발이 과거의 일이 됐다고 주장"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "최근에 변이체를 죽여 본 적 있나요?",
+      "ko": "최근에 변이체를 죽여 본 적 있나요?",
+      "tag": "테스트",
+      "url": "https://news.hada.io/topic?id=38263",
+      "score": 0,
+      "sum": [
+        "뮤테이션 테스트를 설명하는 기술 에세이 (entropicthoughts)",
+        "브랜치 커버리지 100%인데 변이체 21개 중 7개 생존(67%)",
+        "== 와 = 혼동 버그를 변이 테스트가 찾아낸 예시",
+        "하루 1개 변이체부터 시작, LLM으로 변이 생성도 제안"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "경쟁 우위의 해자가 가라앉고 있다",
+      "ko": "경쟁 우위의 해자가 가라앉고 있다",
+      "tag": "AI",
+      "url": "https://news.hada.io/topic?id=38261",
+      "score": 0,
+      "sum": [
+        "AI와 노동·해자를 다룬 의견 에세이",
+        "Anthropic이 xAI에 월 12.5억 달러 컴퓨팅 비용 지불 인용",
+        "주문형 엔지니어링엔 복지·퇴직금 없이 사용료만 남는다 주장",
+        "AI 기업 지배력은 구제금융 없이 망하지 않는 데 달렸다 논지"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락",
+      "ko": "벤치마크 점수는 왜 왜곡되기 시작하나",
+      "tag": "AI",
+      "url": "https://news.hada.io/topic?id=38260",
+      "score": 0,
+      "sum": [
+        "벤치마크 업체 Folkbench 팀의 분석글 (작성자 직접 등록)",
+        "AA 지수 v5.0(10/27) 후 오픈-폐쇄 격차 3→12점",
+        "6월~11월 4차례 개편, 비공개 문항 비중 20%→60%",
+        "일부 모델이 공개 과제 유사 환경으로 학습했다고 지적"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+      "ko": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+      "tag": "AI",
+      "url": "https://news.hada.io/topic?id=38258",
+      "score": 0,
+      "sum": [
+        "코딩 에이전트 워크플로를 다룬 의견 에세이",
+        "Dan Luu 실험서 추가 지시 없는 조건이 평균보다 우수",
+        "DeepSWE서 기본형 mini-swe-agent가 Claude Code 등과 대등",
+        "복잡한 리뷰어 워크플로·팩토리는 불필요해졌다고 주장"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "\"AI\"에 반대하는 이유",
+      "ko": "'AI'에 반대하는 이유",
+      "tag": "AI",
+      "url": "https://news.hada.io/topic?id=38257",
+      "score": 0,
+      "sum": [
+        "Eugen Rochko의 개인 입장문 (계속 갱신하는 의견글)",
+        "창작물 무단 사용·에너지 낭비·권력 집중을 윤리 문제로 지적",
+        "생성 이미지·영상을 정보와 경쟁하는 '디지털 오염'으로 규정",
+        "쓰지 않는 기술은 퇴화한다며 개인의 고립·기술 약화 우려"
+      ]
+    }
+  ]
+}
