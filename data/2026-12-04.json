@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-04",
+  "weekday": "금요일",
+  "picks": [
+    "OpenEuroLLM, 유럽 공개 모델 Prelude 9B 공개 (HN 1위 750점)",
+    "Cloudflare, 완전 양자내성 전환 목표를 2029→2027년으로 앞당김 (HN 727점)",
+    "MiniMax-M4 공개 예고: 총 2.74T·활성 66B MoE, 1M 컨텍스트 (HN 380점)"
+  ],
+  "items": [
+    {
+      "src": "HN",
+      "title": "Prelude 9B open European model",
+      "ko": "유럽 공개 모델 Prelude 9B",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50749376",
+      "score": 750,
+      "sum": [
+        "OpenEuroLLM 컨소시엄 공식 발표, 첫 모델(텍스트 베이스)",
+        "Apache 2.0, 체크포인트·학습 데이터·코드·로그까지 공개",
+        "Qwen 3 유사 36층, GPU 1,024개로 약 10조 토큰 학습",
+        "35개 언어, 컨텍스트 256k, 인스트럭트판은 수주 내 예정"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "ko": "Cloudflare, 2027년 완전 양자내성 전환",
+      "tag": "보안",
+      "url": "https://news.ycombinator.com/item?id=50744609",
+      "score": 727,
+      "sum": [
+        "Cloudflare 공식 블로그, 목표 시점을 2029→2027년으로",
+        "현재 자사 네트워크 연결의 73%가 양자내성 암호 사용",
+        "2026년 말 핵심 시스템, 2027년 2분기 JWT·TLS·SSH 지원",
+        "2027년 초 첫 머클 트리 인증서(MTC) 발급 계획"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Rex is now available to everyone",
+      "ko": "Rex, 모든 사용자에게 공개",
+      "tag": "도구",
+      "url": "https://news.ycombinator.com/item?id=50749139",
+      "score": 575,
+      "sum": [
+        "Superlogical 제품 공지, 대기열 없애고 계정 없이 다운로드",
+        "10/5 공개 테스트 시작, 약 14만 명에게 초대 발송",
+        "macOS·iOS 앱, Linux·Windows·FreeBSD용 서버 제공",
+        "무료·셀프호스팅 가능, 원격 측정·추적 없다고 밝힘"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "ko": "오픈 웨이트 모델은 얼마나 뒤처졌나?",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50748168",
+      "score": 469,
+      "sum": [
+        "Sebastian Raschka 개인 블로그의 데이터 분석 글",
+        "AA 진척 지수로 같은 점수 도달까지의 시차를 측정",
+        "오픈 1위 Kimi K3.1 Pro(337점), 출시 시점 격차 64일",
+        "미국 오픈 1위 Amazon Ergo(323점), 출시 시점 175일"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "ko": "MiniMax-M4: 오픈 웨이트 네이티브 멀티모달 MoE 모델",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50747624",
+      "score": 380,
+      "sum": [
+        "MiniMax 공식 GitHub, 가중치는 '곧 공개' 예정",
+        "총 2.74T·토큰당 활성 66B 파라미터, 컨텍스트 1M",
+        "MSA2 희소 어텐션, KV 캐시 SSD 오프로드(MFlashKV)",
+        "Ascend 950DT 처리량 우위 주장은 업체 자체 수치"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Laravel for COBOL",
+      "ko": "COBOL용 Laravel (풍자 프로젝트)",
+      "tag": "개발",
+      "url": "https://news.ycombinator.com/item?id=50748433",
+      "score": 354,
+      "sum": [
+        "README에 '비공식 풍자 프로젝트'라고 명시, MIT 라이선스",
+        "같은 $5 VPS에서 초당 요청 80 대 Laravel(PHP) 137",
+        "엔드포인트당 코드 188줄 대 1줄로 비교",
+        "로드맵: VSAM식 Eloquent 드라이버 출시, DB2는 진행 중"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "Tailscale v1.106의 양자내성 키 교환",
+      "ko": "Tailscale v1.106의 양자내성 키 교환",
+      "tag": "보안",
+      "url": "https://news.hada.io/topic?id=38330",
+      "score": 0,
+      "sum": [
+        "Tailscale 공식 블로그, WireGuard 교환에 ML-KEM-768 추가",
+        "양쪽 기기 모두 v1.106 이상이면 자동 적용",
+        "두 방식 중 하나만 안전해도 키 노출 안 되게 설계",
+        "기밀성 대상, 기기 인증은 기존 방식 유지"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "NixOS 26.11 - GNOME 51과 GCC 16을 도입한 Linux 배포판 릴리스",
+      "ko": "NixOS 26.11 릴리스: GNOME 51·GCC 16",
+      "tag": "OS",
+      "url": "https://news.hada.io/topic?id=38328",
+      "score": 0,
+      "sum": [
+        "NixOS 공식 발표, 코드명 Zokor, 2027/6/30까지 지원",
+        "패키지 8,486개 추가·23,965개 업데이트·3,098개 제거",
+        "GNOME 51·GCC 16, LLVM은 21 유지",
+        "26.05는 2026년 12월 31일 이후 보안 업데이트 종료"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "인간의 생각을 Qwen으로 전달하기",
+      "ko": "인간의 생각을 Qwen으로 전달하기",
+      "tag": "AI",
+      "url": "https://news.hada.io/topic?id=38327",
+      "score": 0,
+      "sum": [
+        "연구 실험 보고, 뇌 신호를 40개 벡터로 Qwen2.5-7B에 주입",
+        "참가자 T12 기록 100개 중 21개 단어까지 정확히 복원",
+        "Qwen 자체는 수정 없이 작은 어댑터만 학습",
+        "이식 전극·약 1천 개 기록·50단어 어휘 제한 필요"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "워싱턴주 Redmond 경찰, AI 대규모 감시를 비밀리에 도입",
+      "ko": "Redmond 경찰, AI 대규모 감시 비밀 도입",
+      "tag": "사회",
+      "url": "https://news.hada.io/topic?id=38332",
+      "score": 0,
+      "sum": [
+        "지역 매체 Eastside Watch 보도",
+        "카메라 115대 이상을 AXON FUSUS AI 감시 플랫폼에 연결",
+        "번호판 인식·인상착의 경보 가능, 영상 30일 보관",
+        "실시간 정보센터 가동이 공청회에서 언급 안 됐다고 보도"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "1분 미만의 CI",
+      "ko": "1분 미만의 CI",
+      "tag": "개발",
+      "url": "https://news.hada.io/topic?id=38331",
+      "score": 0,
+      "sum": [
+        "ERP 기업 Moab 엔지니어링 블로그 사례 글",
+        "모노레포 전환 후 CI 소요 시간 중앙값 1분 미만 달성",
+        "초기 구성 재시험 땐 3시간 후 시간 초과로 종료",
+        "16 vCPU 러너 8~12초 내 시작, 단위 테스트는 매번 전부"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "모든 소프트웨어는 형편없다 (2007)",
+      "ko": "모든 소프트웨어는 형편없다 (2007)",
+      "tag": "에세이",
+      "url": "https://news.hada.io/topic?id=38333",
+      "score": 0,
+      "sum": [
+        "2007년 cat-v.org 의견 목록 글 공유 (뉴스 아님)",
+        "복잡성을 적으로, 단순성을 최고 품질로 꼽음",
+        "XML·YAML 대신 JSON·CSV·UTF-8 텍스트 선호",
+        "작성 중인 목록이며 대부분 항목에 상세 근거 없음"
+      ]
+    }
+  ]
+}
