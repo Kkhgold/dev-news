@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-07",
+  "weekday": "월요일",
+  "picks": [
+    "텐센트 Hy의 '수학자용 오픈소스 연구 보조 모델' 글이 HN 1위 (734점)",
+    "에이전트 메모리, 원본 로그만으로 DolphinBench 85.7% 달성 (HN 553점)",
+    "Lutnick의 Nvidia 수출 조사 개입 의혹, 부하들이 FBI에 자료 전달 (HN·긱뉴스)"
+  ],
+  "items": [
+    {
+      "src": "HN",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "ko": "오픈소스 모델을 수학자의 믿을 만한 연구 보조로 만들기",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50784883",
+      "score": 734,
+      "sum": [
+        "텐센트 Hy 연구 페이지(HyMath) 글",
+        "원문 접근이 막혀 제목만 정리 (자바스크립트 전용 페이지)"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "LLM UI smells and how to avoid them",
+      "ko": "LLM이 만든 UI의 '냄새'와 피하는 법",
+      "tag": "개발",
+      "url": "https://news.ycombinator.com/item?id=50783703",
+      "score": 636,
+      "sum": [
+        "GitHub Gist 가이드 겸 의견 글, LLM 생성 UI 문제를 8가지로 분류",
+        "원인으로 분포 수렴, RLHF의 '화려함' 함정, 컨텍스트 누출 지목",
+        "기본 보라색(#6366f1, #8b5cf6) 남용을 대표 예로 듦",
+        "7개 항목 체크리스트 제시, 스타 371개"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "The bitter lesson for agent memory",
+      "ko": "에이전트 메모리를 위한 '쓴 교훈'",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50779419",
+      "score": 553,
+      "sum": [
+        "Hatchery 자사 블로그의 벤치마크 글 (끝에 제품 홍보 포함)",
+        "DolphinBench에서 원본 로그 방식 85.7%, 비용 $4.73",
+        "비교 대상 Mem0는 70.7%, $96.21 (일부 수치는 자체 보고)",
+        "Opus 5.5 CL-Bench 보상, 무상태 0.422→원본 로그 0.768"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Local models are good enough now",
+      "ko": "이제 로컬 모델로 충분하다",
+      "tag": "AI",
+      "url": "https://news.ycombinator.com/item?id=50783316",
+      "score": 492,
+      "sum": [
+        "개인 블로그 의견 글, Qwen3.8-27B 출시 후 Claude 구독을 끊었다고 밝힘",
+        "Qwen3.8-27B·Inkling 2 Mini 양자화판은 24GB GPU에서 구동",
+        "8비트 KV 캐시로 20만 토큰 이상 컨텍스트 가능",
+        "1000달러대 AMD·Intel 24GB 카드 권장, 속도·병렬성은 기대 말라"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "ko": "취리히 로펌 창문의 암호문 풀기",
+      "tag": "에세이",
+      "url": "https://news.ycombinator.com/item?id=50785014",
+      "score": 385,
+      "sum": [
+        "Walder Wyss 사무실 창의 6개 패널 암호, 11년간 걸려 있었음",
+        "기호 체계상 가능한 기호 48개, 패널 1의 고유 기호 22개",
+        "해독문은 라틴어, 오비디우스 『변신 이야기』 1권 구절",
+        "2015년 작, 작가는 Urs Beat Roth"
+      ]
+    },
+    {
+      "src": "HN",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "ko": "Lutnick의 Nvidia 조사 개입에 부하들이 FBI까지 찾아가",
+      "tag": "사회",
+      "url": "https://news.ycombinator.com/item?id=50787332",
+      "score": 348,
+      "sum": [
+        "New Republic 기사, CBS 보도 재인용",
+        "Lutnick 상무장관 등이 Nvidia 칩 중국 수출 조사에 반복 개입 의혹",
+        "조사 50~60건이 젠슨 황 측과 회동 뒤 중단됐다는 익명 증언",
+        "Lutnick 측은 \"완전히 사실 아님\"이라고 부인"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "OpenAI mcpfs: MCP 파일시스템 도구",
+      "ko": "OpenAI mcpfs: MCP 파일시스템 도구",
+      "tag": "도구",
+      "url": "https://news.hada.io/topic?id=38495",
+      "score": 0,
+      "sum": [
+        "MCP 서버를 읽기 전용 파일시스템으로 노출하는 OpenAI 프로젝트",
+        "Unix 도구로 리소스를 읽고 MCP 도구를 셸 명령으로 실행",
+        "Rust 구현, Apache 2.0, Linux FUSE·virtio-fs 지원",
+        "개발자용 데모로 프로덕션 비권장, 신뢰 서버에만 사용"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "트럼프가 오염 규제 적용을 면제한 텍사스 공장, 발암물질 대량 배출",
+      "ko": "트럼프가 오염 규제 적용을 면제한 텍사스 공장, 발암물질 대량 배출",
+      "tag": "사회",
+      "url": "https://news.hada.io/topic?id=38494",
+      "score": 0,
+      "sum": [
+        "NYT 기사 링크 글, 본문 요약 없음",
+        "원문 접근이 막혀 제목만 정리"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "Show GN: 난 수묵화(묵란도)를 그리는 프로그램을 만들었습니다",
+      "ko": "Show GN: 난 수묵화(묵란도)를 그리는 프로그램을 만들었습니다",
+      "tag": "개발",
+      "url": "https://news.hada.io/topic?id=38493",
+      "score": 0,
+      "sum": [
+        "Show GN, 묵란도를 무작위 구도·화풍으로 그리는 브라우저 JS 프로그램",
+        "한시 약 800개를 분류해 그림에 맞는 화제를 골라 씀",
+        "먹의 흡수·마름, 종이·비단 차이와 인장 닳음까지 모델링",
+        "작성자가 동양화·한시 관련 지적을 요청"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "타원곡선을 얼마나 빨리 깰 수 있을까?",
+      "ko": "타원곡선을 얼마나 빨리 깰 수 있을까?",
+      "tag": "보안",
+      "url": "https://news.hada.io/topic?id=38490",
+      "score": 0,
+      "sum": [
+        "ecdlp.live 소개, 타원곡선 이산로그 풀이 속도 추적 서비스",
+        "일일 스피드런과 실서비스 곡선용 실시간 카나리 운영",
+        "작업량 예: ECDLP-80 2^40(GPU 1대), P-256 2^128",
+        "오픈소스 Rust CLI를 GitHub에 공개"
+      ]
+    },
+    {
+      "src": "GN",
+      "title": "SF를 싫어하는 사람들을 위한 SF",
+      "ko": "SF를 싫어하는 사람들을 위한 SF",
+      "tag": "에세이",
+      "url": "https://news.hada.io/topic?id=38491",
+      "score": 0,
+      "sum": [
+        "에세이 요약, 『앨저넌에게 꽃을』 재독에서 출발",
+        "현재 배경의 평범한 인물에게 비범한 일이 생기는 이야기가 통한다고 봄",
+        "반례로 『듄』을 듦",
+        "SF를 안 읽는 사람용 추천작 13권 제시"
+      ]
+    }
+  ]
+}
