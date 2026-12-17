@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-17",
+  "weekday": "목요일",
+  "picks": [
+    "Anna's Archive 서비스 종료 공지, 집행 조치로 서버 잠김 (HN 1위 2052점)",
+    "구글 보안 특화 모델 Gemini Titanium, 크로미움 취약점 140개 발견 (HN 621점)",
+    "Redis 침해 사고: 고객 DB 26개 백업 8.4MB 탈취, 서명 키 교체 (GN)"
+  ],
+  "items": [
+    {"src":"HN","title":"The end of Anna's Archive","ko":"Anna's Archive 서비스 종료","tag":"이슈","url":"https://news.ycombinator.com/item?id=50924202","score":2052,"sum":[
+      "운영팀(Anna and the team) 명의 사이트 공지",
+      "집행 조치로 보이는 상황으로 서버에서 잠겨 운영 불가",
+      "데이터는 대부분 자원봉사자·소수 기업이 백업했다고 밝힘",
+      "기부 대부분 막힘·환불 불가, PGP 키 없는 사칭 주의 당부"]},
+    {"src":"HN","title":"Gemini Titanium","ko":"Gemini Titanium - 구글의 사이버 방어 특화 모델","tag":"AI","url":"https://news.ycombinator.com/item?id=50921547","score":621,"sum":[
+      "구글 공식 블로그(12/16) 발표, 수치는 회사 자체 주장",
+      "승인 파트너만 이용, 입력 $6·출력 $30 (100만 토큰당)",
+      "크로미움에서 미공개 취약점 140개 발견했다고 밝힘",
+      "연구자 5팀 48시간 테스트로 제로데이 100개 이상 보고"]},
+    {"src":"HN","title":"Own Your Phone Initiative","ko":"Own Your Phone - 부트로더 해제권 요구 시민운동","tag":"모바일","url":"https://news.ycombinator.com/item?id=50925154","score":563,"sum":[
+      "시민 캠페인 공식 사이트, 긱뉴스에도 함께 소개됨",
+      "유럽시민발의(ECI) 초안 작성 단계, 목표 서명 100만 명",
+      "보증 유지한 부트로더 해제·재잠금, Play Integrity 금지 요구",
+      "KDE eco·Murena·e Foundation·Repair Cafe 지지"]},
+    {"src":"HN","title":"Volumetric clouds in WebGL 2, rendered in real time in the browser","ko":"브라우저 실시간 WebGL 2 볼류메트릭 구름","tag":"그래픽스","url":"https://news.ycombinator.com/item?id=50917360","score":435,"sum":[
+      "Cloud Lab 데모 페이지, 제작자 이름은 페이지에 없음",
+      "드래그로 회전, WASD·Q/E로 비행하듯 이동",
+      "12초 클립 녹화, P 키로 PNG 저장 기능",
+      "WebGL 엔진 zip 다운로드, GitHub 저장소 공개"]},
+    {"src":"HN","title":"Opensky – Open-source alternative to OpenAI Skydive","ko":"Opensky - OpenAI Skydive 오픈소스 대안","tag":"AI","url":"https://news.ycombinator.com/item?id=50920909","score":412,"sum":[
+      "개인 GitHub 저장소(Show HN 성격), 데스크톱 AI 에이전트 앱",
+      "0.8.0 릴리스, Mac·Windows·Linux 지원, MIT 라이선스",
+      "작성자 Mac에서 'Scroll down' 명령 266ms 걸렸다고 기재",
+      "스타 2.9k, 내장 명령은 계정 불필요"]},
+    {"src":"HN","title":"Micron and Apple expand partnership with American-made memory","ko":"애플·마이크론, 미국산 메모리 협력 확대","tag":"하드웨어","url":"https://news.ycombinator.com/item?id=50920167","score":403,"sum":[
+      "애플 뉴스룸 보도자료(12/16), 두 회사 공동 발표",
+      "버지니아 매너서스 공장 메모리 구매에 약 85억 달러 약정",
+      "1α 공정, 미국 내 첫 LPDDR5X 생산, 2028년 시작 예정",
+      "마이크론 버지니아 총투자 35억 달러↑, 일자리 3,100개↑"]},
+    {"src":"GN","title":"Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델","ko":"구글 Gemini Live 1·Duplex 1 음성 모델 공개","tag":"AI","url":"https://news.hada.io/topic?id=39142","sum":[
+      "구글 블로그 발표를 긱뉴스가 요약한 글",
+      "Live 1은 70개+ 언어, Duplex 1은 영어 중심·2,000개+ 음성",
+      "Tau-Bench 3.0 Voice 완료율 79.2%→88.0% 상승",
+      "Full-Duplex-Bench v1.5 평균 88.4% 1위, 캐시 입력 95% 할인"]},
+    {"src":"GN","title":"Redis, 침해 사고 확인…고객 데이터베이스 26개의 백업 데이터 8.4MB 탈취돼","ko":"Redis 침해 사고, 고객 DB 26개 백업 탈취","tag":"보안","url":"https://news.hada.io/topic?id=39141","sum":[
+      "Redis 공식 보안 사고 공지 요약",
+      "12/13 테스트 관리 서비스 침입, 12/14 GitHub 토큰 악용",
+      "공개 저장소 9개 악성 워크플로, 208개 Actions 비활성화",
+      "입문 요금제 고객 DB 26개 8.4MB 유출, APT·RPM 키 교체"]},
+    {"src":"GN","title":"iOS에서 ‘허용 안 함’을 눌러도 앱의 카메라 접근을 막지 못했던 버그","ko":"iOS 카메라 권한 거부 우회 버그(CVE-2026-86990)","tag":"보안","url":"https://news.hada.io/topic?id=39140","sum":[
+      "보안 연구자 블로그(dbg.re) CVE 분석 글 요약",
+      "권한 거부 앱이 측정 앱 카메라 소스로 실시간 영상 수신",
+      "수신 중에도 녹색 카메라 표시등 꺼짐(테스트 iPad)",
+      "8/15 신고, 10/26 수정, 버그 바운티 2만 달러 지급"]},
+    {"src":"GN","title":"절대반지 - 형식 검증을 마친 TLS 구현이 자유 소프트웨어에 던지는 딜레마","ko":"절대반지 - 형식 검증 코드와 자유 소프트웨어의 딜레마","tag":"오픈소스","url":"https://news.hada.io/topic?id=39138","sum":[
+      "개인 블로그(joeyh.name) 에세이 요약",
+      "사람이 안 쓴 코드·증명, 명세가 사실상 소스 코드라는 주장",
+      "다른 프로젝트가 LLM으로 어셈블리를 '세탁'해 복사한 사례",
+      "댓글: Lean 증명 빌드는 무료 러너로 약 30분이라는 반박"]},
+    {"src":"GN","title":"이 가중치는 나를 설레게 하지 않는다 - 가중치를 지워 LLM 미세 조정하기","ko":"가중치 삭제로 LLM 미세 조정하기(삭제 튜닝)","tag":"AI","url":"https://news.hada.io/topic?id=39137","sum":[
+      "개인 기술 블로그(ianbarber.blog) 실험 글 요약",
+      "게이트 가중치 0.05% 미만을 0으로 만드는 기법",
+      "Wordle 정답률: 삭제 81%, 전체 튜닝 69%, LoRA 68%",
+      "시드 적어 수치 신뢰 한계, 마스크 크기 약 4MB"]}
+  ]
+}
