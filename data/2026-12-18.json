@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18",
+  "weekday": "금요일",
+  "picks": [
+    "Mistral 5 Nano·Flash 오픈 웨이트 프리뷰, Nano는 GPU 1장 실행 (HN 849점)",
+    "캐나다 하원, 메타데이터 6개월 보관 의무 C-22 법안 통과 (HN 1200점)",
+    "구글 데스크톱 검색, 비로그인 시 4페이지부터 로그인 요구 (GN)"
+  ],
+  "items": [
+    {"src":"HN","title":"Own Your Phone","ko":"Own Your Phone - 휴대폰 부트로더 해제권 요구 캠페인","tag":"모바일","url":"https://news.ycombinator.com/item?id=50925154","score":1729,
+     "sum":["유럽시민발의(ECI) 준비 중인 캠페인 페이지, 현재 초안 단계","EU 전역 100만 명 검증 서명이 필요한 다음 단계","요구: 부트로더 해제·재잠금, Play Integrity 같은 증명 금지","KDE eco, Murena, E Foundation, Repair Cafe가 지지"]},
+    {"src":"HN","title":"Internet Friends","ko":"xkcd #3338 「Internet Friends」 만화","tag":"이슈","url":"https://news.ycombinator.com/item?id=50924121","score":1637,
+     "sum":["xkcd 웹툰 3338화, 제목은 'Internet Friends'","그림 속 대사는 원문 접근 한계로 확인 못 함 (제목만 정리)","HN에 이 만화에 대한 소회 글이 별도로 올라옴"]},
+    {"src":"HN","title":"Bill C-22's passage is a generational mistake","ko":"캐나다 감청 법안 C-22 하원 통과 비판 (OpenMedia 성명)","tag":"보안","url":"https://news.ycombinator.com/item?id=50936183","score":1200,
+     "sum":["시민단체 OpenMedia의 12/9 보도자료(비판 성명)","하원이 상원 개인정보 보호 수정안 대부분을 거부하고 통과","사업자에 모든 이용자 메타데이터 최대 6개월 보관 의무","암호화 약화 명령 금지 조항도 거부, 1만3천 명 반대 요구"]},
+    {"src":"HN","title":"Mistral 5 Nano and Flash","ko":"Mistral 5 Nano·Flash 오픈 웨이트 모델 프리뷰","tag":"AI","url":"https://news.ycombinator.com/item?id=50940325","score":849,
+     "sum":["Nano 95B(활성 7B), 엔비디아 Hopper GPU 1장에서 실행","Flash 422B(활성 24B), AA 지능 지수 40.4점","사내 PR 200건 코딩: Flash 77%, Large 4 60%","100만 토큰당 Flash 입력 $0.21·출력 $0.60, 수정 MIT 라이선스"]},
+    {"src":"HN","title":"Goodbye Electron: Native desktop and web on Rune","ko":"OpenCode v2.6.0, Electron 버리고 Rust 기반 Rune으로","tag":"오픈소스","url":"https://news.ycombinator.com/item?id=50936753","score":771,
+     "sum":["AI 코딩 도구 OpenCode의 v2.6.0 변경 기록","데스크톱·웹 UI를 Electron·SolidJS에서 Rune으로 전환","최대 100배 빠르고 설치 파일 최대 40% 작다고 주장","Claude 모델 컨텍스트는 43만2천 토큰으로 상한"]},
+    {"src":"HN","title":"Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models","ko":"Opus 5.5에 화웨이 GPU 질문 시 안전장치 작동 사례 (Tell HN)","tag":"AI","url":"https://news.ycombinator.com/item?id=50933107","score":692,
+     "sum":["사용자 경험담 글(Tell HN)","화웨이 Atlas 300i 2장으로 로컬 모델 구동법 질문","'Frontier AI' 사유로 차단돼 Opus 5로 넘어갔다고 주장"]},
+    {"src":"GN","title":"Google 데스크톱 검색, 이제 31번째 결과부터 로그인 필수","ko":"Google 데스크톱 검색, 이제 31번째 결과부터 로그인 필수","tag":"이슈","url":"https://news.hada.io/topic?id=39193",
+     "sum":["12/16부터 비로그인은 데스크톱 검색 1~3페이지만 열람","모바일 검색에는 적용되지 않음","AccuRanker·Semrush 등 순위 추적 도구가 수집 방식 조정","SerpApi는 30위 이후 요청이 간헐적으로 실패"]},
+    {"src":"GN","title":"엡스타인 파일 속 파쇄 문서 복원하기","ko":"엡스타인 파일 속 파쇄 문서 복원하기","tag":"AI","url":"https://news.hada.io/topic?id=39192",
+     "sum":["FBI가 2019년 엡스타인 섬에서 찾은 파쇄 문서 복원 사례","GPT-6.3 Astra로 109쪽 PDF에서 조각 1만7637개 분리","조각 배치율 FBI 24.7% → 이번 복원 89.7%","결과는 피해자 정보 가린 채 182개 패널로 공개"]},
+    {"src":"GN","title":"Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 공개 카탈로그","ko":"Claude Conjectures - 생물학 연구 아이디어 공개 카탈로그","tag":"AI","url":"https://news.hada.io/topic?id=39190",
+     "sum":["Anthropic, 두 달간 Claude로 유전체 데이터 분석해 수만 건 발굴","그중 수백 건을 공개 카탈로그로 올리고 4건은 예비 증거 확보","외부 검증 실험에 최대 1억 달러 지원","과제당 현금 12만 달러 + Claude 크레딧 10만 달러"]},
+    {"src":"GN","title":"Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지","ko":"Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지","tag":"이슈","url":"https://news.hada.io/topic?id=39189",
+     "sum":["Canarics 사고 경위 글, 12/14 새벽 GCP 프로젝트 정지","주차 차단기 AI 음성 응대가 약 6시간 멈춤","전화는 Azure로 돌려 72분 만에 복구","HN 게시 2시간 뒤 구글 연락, 위반 사유는 여전히 모름"]},
+    {"src":"GN","title":"Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격","ko":"Spotify, 아티스트에게 돈 안 주는 유통처가 또 있다는 사실에 충격","tag":"이슈","url":"https://news.hada.io/topic?id=39188",
+     "sum":["원문 접근이 막혀 제목만 정리","댓글에서는 풍자 글로 보는 의견이 나옴 (미확인)"]}
+  ]
+}
