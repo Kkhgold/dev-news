@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "weekday": "월요일",
+  "picks": [
+    "\"Opus 5.5가 생물학 관련 코드를 거부\" 연구자 글이 HN 1위 (1,817점)",
+    "Anthropic 접속 대역 차단 목록 저장소 등장, 현재 README는 삭제 (HN 1,356점)",
+    "TypeScript 7.1 Content Mapper로 .sql·.vue 등을 타입 포함 import (HN 529점)"
+  ],
+  "items": [
+    {"src":"HN","title":"Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code","ko":"Opus 5.5가 '생물학 관련' 코드 작업을 거부한다는 사용자 글","tag":"AI","url":"https://news.ycombinator.com/item?id=50968353","score":1817,"sum":["혈액세포 데이터를 다루는 박사후연구원의 Tell HN 경험담","Claude for Science 할인 구독으로 약 두 달은 잘 썼다고 함","며칠 전부터 'safeguards' [bio] 표시와 함께 코드 작업 거부","건강한 기증자 데이터 분석이고, Fable 5.2는 아직 동작한다고 적음"]},
+    {"src":"HN","title":"Block Anthropic traffic from your websites","ko":"웹사이트에서 Anthropic 트래픽 차단하기 (GitHub 저장소)","tag":"이슈","url":"https://news.ycombinator.com/item?id=50976255","score":1356,"sum":["저장소 설명은 'Block known Anthropic source networks'","12/20 생성, 현재 GitHub 스타 602개","확인 시점에 README 내용이 'Removed'로 바뀌어 있음","차단 대상 목록 등 세부 내용은 확인 불가"]},
+    {"src":"HN","title":"Cloudflare blocks users who try to avoid being fingerprinted","ko":"Cloudflare, 지문 추적을 피하려는 사용자 차단","tag":"보안","url":"https://news.ycombinator.com/item?id=50975635","score":644,"sum":["원문은 Cloudflare 보안 확인 실패 화면 스크린샷 한 장","'Canvas Randomization Detected'로 오류 600010 표시","CanvasBlocker·Privacy Badger 등 확장 해제를 안내","캔버스 지문이 보안 검증에 필요하다는 문구 포함"]},
+    {"src":"HN","title":"TypeScript's new Content Mapper API is a big deal","ko":"TypeScript의 새 Content Mapper API가 중요한 이유","tag":"개발","url":"https://news.ycombinator.com/item?id=50974454","score":529,"sum":["TypeScript 7.1에 들어가는 tsc 공식 플러그인 체계 소개","외부 프로그램이 JSON-RPC(stdio)로 .sql·.vue 등을 타입으로 변환","타입 검사만 담당, JS 생성은 번들러 플러그인이 맡음","CLI는 --runExternalCode 필요, 저자는 SQL 매퍼 Reylo 개발자"]},
+    {"src":"HN","title":"Show HN: A web browser for going down rabbit holes","ko":"Show HN: 꼬리에 꼬리를 무는 탐색용 캔버스 브라우저","tag":"개발","url":"https://news.ycombinator.com/item?id=50975131","score":395,"sum":["1인 개발자의 Show HN, 이름은 Canvas Browser","탭 대신 무한 캔버스에 웹페이지를 펼쳐 배치","Swift 앱 + Rust 캔버스 엔진 + Chromium 렌더링","무료, 현재 macOS 15+ 애플 실리콘 전용"]},
+    {"src":"HN","title":"Ask HN: What are your predictions for 2027?","ko":"Ask HN: 2027년 예측은?","tag":"이슈","url":"https://news.ycombinator.com/item?id=50977627","score":330,"sum":["연례 예측 스레드, 댓글 777개","예측 하나당 목록 한 줄로 쓰자는 규칙 제시","2018~2026년 지난 스레드 링크도 함께 정리"]},
+    {"src":"GN","title":"모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다","ko":"모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다","tag":"보안","url":"https://news.hada.io/topic?id=39375","sum":["Gemini 작업 알림으로 남의 채팅 제목·대화 ID를 실시간 수신","알림 서비스 Punctual의 객체가 공개로 설정된 탓","전체 프롬프트·답변은 볼 수 없었음","구글은 11/19 수정 완료, 처리까지 70일 걸림"]},
+    {"src":"GN","title":"macOS에 17년간 숨어 있던 버그","ko":"macOS에 17년간 숨어 있던 버그","tag":"개발","url":"https://news.hada.io/topic?id=39379","sum":["install -C가 HFS 압축 파일 플래그를 지워 0바이트로 보이게 함","플래그 복사 코드는 2001년, HFS 압축은 2009년 도입","Astral은 cmp -s로 먼저 비교해 우회","/etc/ssl/cert.pem이 한 달 넘게 낡은 CA를 신뢰한 문제도 언급"]},
+    {"src":"GN","title":"Google, 더 많은 검색 결과를 보려면 로그인이 필요하다고 확인","ko":"Google, 더 많은 검색 결과는 로그인 필요하다고 확인","tag":"이슈","url":"https://news.hada.io/topic?id=39377","sum":["검색 결과 3페이지 이후는 구글 계정 로그인 필요","대변인: 대규모 스크래핑·스팸·악용 방지 목적","시크릿 모드도 동일, 데스크톱에서만 확인됨","Android 브라우저는 제한 없는 것으로 보임"]},
+    {"src":"GN","title":"Muse Video 2 - 소리가 있는 영상을 생성하고 편집하는 Meta의 AI 모델","ko":"Muse Video 2 - 소리 있는 영상 생성·편집 Meta AI 모델","tag":"AI","url":"https://news.hada.io/topic?id=39380","sum":["720p, 4~30초 영상, 화면 비율 6종 지원","API 요금은 입력·출력 각각 초당 0.08달러","fal·Runway에서 제공 중, Adobe Firefly 도입 예정","제품 사진 한 장으로 20초 광고 만드는 예시 소개"]},
+    {"src":"GN","title":"Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 & regexp 가속 라이브러리","ko":"Show GN: ggrep - Go SIMD 기반 ripgrep 호환 검색 도구","tag":"오픈소스","url":"https://news.hada.io/topic?id=39378","sum":["국내 개발자의 Show GN, 코딩 에이전트 반복 검색을 겨냥","Go 1.27 SIMD로 NEON·AVX2·AVX-512 커널 사용","경로·트라이그램만 담은 mmap 인덱스 캐시 사용","rg 16.0.0 플래그 호환, 큰 저장소 첫 인덱싱 30~60초"]},
+    {"src":"GN","title":"Show HN: 구독 해지 바로가기 51개와 환불 분쟁 대응 문구를 모은 공개 목록","ko":"Show HN: 구독 해지 바로가기 51개·환불 대응 문구 공개 목록","tag":"오픈소스","url":"https://news.hada.io/topic?id=39376","sum":["Show HN 프로젝트를 소개한 글, MIT 라이선스 저장소","51개 이상 서비스의 해지 경로와 환불 요청 문구 정리","Adobe 50% 중도 해지 수수료를 피하는 절차 안내","Amazon Prime 갱신 후 미사용 시 3일 내 환불 안내"]}
+  ]
+}
