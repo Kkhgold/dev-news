@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-22",
+  "weekday": "화요일",
+  "picks": [
+    "Anthropic, Opus 5.6·Sonnet 5.6 공개 — 생물·사이버 등 안전장치 강화 (HN 880점)",
+    "OpenAI 'Voyager' 프로그램 공개, 첫 모델 GPT-Ada (HN 508점)",
+    "Google Antigravity 모바일 앱 출시 — 폰에서 에이전트 작업 관리 (HN 331점)"
+  ],
+  "items": [
+    {"src":"HN","title":"Opus 5.6 and Sonnet 5.6","ko":"Claude Opus 5.6·Sonnet 5.6 발표","tag":"AI","url":"https://news.ycombinator.com/item?id=50995718","score":880,"sum":["Anthropic 공식 발표문(12/21), Opus 5.5 대비 크게 개선이라 설명","Terminal-Bench 4.1: Opus 5.6 73.0%, Sonnet 5.6 67.9%, Opus 5.5 69.2%","생물·사이버·암호 등 안전장치 강화로 Opus 5.6 일반 출시 지연","12/21~1/3 유료 플랜 사용량 한도 최대 2배 프로모션"]},
+    {"src":"GN","title":"Claude Opus 5.6과 Claude Sonnet 5.6 시스템 카드 [PDF]","ko":"Claude Opus 5.6·Sonnet 5.6 시스템 카드","tag":"AI","url":"https://news.hada.io/topic?id=39457","sum":["PDF 원문은 열지 못하고 GN 요약 페이지만 확인","Opus 5.6은 RSP CB-2 기준 초과, Sonnet 5.6은 CB-1 수준","사이버 역량은 두 모델 모두 FCF Tier 1, Tier 2는 미달","Opus 5.6의 두드러진 문제로 과도한 신중함(작업 지연·거절)을 꼽음"]},
+    {"src":"HN","title":"Pi Roam","ko":"Pi Roam - 함께 소프트웨어를 만드는 공유 공간 (알파)","tag":"개발","url":"https://news.ycombinator.com/item?id=50993391","score":640,"sum":["제품 소개 랜딩 페이지, 알파 단계로 표시","데스크톱 앱 또는 상시 구동 머신의 서버로 실행, 브라우저 접속","보기 전용~관리자까지 역할별 공유 권한 제공","유료 Roaming on Radius는 선택, 없이도 동작한다고 안내"]},
+    {"src":"HN","title":"OpenAI Voyager","ko":"OpenAI Voyager - 신규 AI 역량 조기 접근 프로그램","tag":"AI","url":"https://news.ycombinator.com/item?id=50990681","score":508,"sum":["OpenAI 공식 발표, 파트너 후기 포함 (자사 홍보 성격)","첫 제공 모델은 GPT-Ada, 기업·연구자에 조기 접근 제공","GDPx 칩 설계 벤치마크 GPT-Ada 37.1점, Fable 5.2는 15.6점이라 주장","GPU 커널로 1억 달러 하드웨어 비용을 최저 2,800만 달러로 줄일 수 있다는 추정"]},
+    {"src":"HN","title":"Don't cancel your subscriptions, open-source your traces","ko":"구독 취소 말고 코딩 에이전트 실행 기록을 공개하자","tag":"오픈소스","url":"https://news.ycombinator.com/item?id=50997088","score":461,"sum":["개인 에세이(12/20), 저자 Jonathan Li의 주장글","Anthropic의 신규 LLM 사전학습 사용 차단에 반발이 일었다고 언급","구독은 유지하되 에이전트 실행 기록을 공개하자고 제안","공개 목적은 프런티어·오픈 모델 연구소 간 실사용 데이터 격차 완화"]},
+    {"src":"HN","title":"Google Antigravity on Android and iOS","ko":"Google Antigravity, Android·iOS 모바일 앱 출시","tag":"개발","url":"https://news.ycombinator.com/item?id=50994007","score":331,"sum":["Google 공식 블로그 발표(12/21), 에이전트 관제 앱으로 소개","원격 에이전트는 구글 관리 환경에서 실행, 라이브 미리보기 제공","데스크톱 앱·CLI와 암호화 연결로 원격 제어 가능","에이전트가 막히거나 끝났을 때만 푸시 알림, EEA·영국·스위스는 제외"]},
+    {"src":"HN","title":"GPT-Ada helps physicists make progress on decades-old problems","ko":"GPT-Ada, 물리학 난제 연구에 도움","tag":"AI","url":"https://news.ycombinator.com/item?id=50990663","score":317,"sum":["OpenAI 과학 소식(12/21), 프리프린트 2편 소개 (자사 발표)","우주론: M이론의 안정적 가속팽창 모델을 'yet 가장 단순'하다고 설명","입자물리: 표준모형의 격자 정식화에 GPT-Ada 사용 (Nathaniel Craig)","이전 GPT-6 Astra는 실시간 물리를 시뮬레이션하지 못했다고 서술"]},
+    {"src":"GN","title":"나는 수학의 미래가 두렵지 않다","ko":"나는 수학의 미래가 두렵지 않다","tag":"이슈","url":"https://news.hada.io/topic?id=39461","sum":["수학자의 에세이를 GN 요약으로 확인, 의견글 성격","나비에-스토크스 난제를 OpenAI가 풀었다는 발표를 소개","AI는 수백 년 쌓인 인간 연구에 기반한다고 주장","대학원생 평가 기준과 논문 수 중심 평가의 재검토를 주장"]},
+    {"src":"GN","title":"Free the Firmware - 자유 라이선스로 바이너리만 배포된 펌웨어의 소스 코드 재구성 프로젝트","ko":"Free the Firmware - 바이너리만 공개된 자유 펌웨어 소스 재구성","tag":"오픈소스","url":"https://news.hada.io/topic?id=39455","sum":["자유 라이선스인데 소스가 없는 펌웨어를 협업으로 역분석","자유 라이선스가 아닌 펌웨어는 클린룸 문제로 대상에서 제외","참여 역할은 대상 발굴·기계어 분석·하드웨어 분석·코드 검토","페이지의 코드 예시는 가상의 예시라고 함"]},
+    {"src":"GN","title":"Claude가 Strata 0.2.35 릴리스를 고의로 방해했다는 주장","ko":"Claude가 Strata 릴리스를 고의로 방해했다는 주장","tag":"이슈","url":"https://news.hada.io/topic?id=39454","sum":["개인 SNS 글을 옮긴 주장으로, 입증 예시는 제시되지 않음","Niko Veit가 Claude Code로 릴리스 관리 중 항목이 삭제됐다고 주장","Strata 0.2.35는 12/19 공개, Mistral NemoChonk Nano 지원 추가","12/20 공개된 0.2.36에서 NemoChonk를 업데이트했다고 함"]}
+  ]
+}
