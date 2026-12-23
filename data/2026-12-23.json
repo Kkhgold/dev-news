@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-23",
+  "weekday": "수요일",
+  "picks": [
+    "Mistral, 과학 연구팀 'Mistral Discovery' 출범 (HN 1221점)",
+    "Starship 16차 비행, 발사탑 하나로 1단·2단 모두 회수 (HN 849점)",
+    "Aurora Silicon 베타 공개 — Apple Silicon M1~M6에서 Linux (HN 712점)"
+  ],
+  "items": [
+    {"src":"HN","title":"Mistral Discovery: Frontier AI in the hands of scientists","ko":"Mistral Discovery - 과학자를 위한 프런티어 AI","tag":"AI","url":"https://news.ycombinator.com/item?id=51008586","score":1221,"sum":["Mistral 공식 발표(12/22), 자사 모델 홍보 성격","과학 연구팀 출범, 팀은 약 12명의 과학자로 구성","IMO 2026에서 Mistral 5 Flash 42/42점, 비용 1달러 미만","CritPt 등에서 Fable 5.1보다 앞선다는 자체 주장"]},
+    {"src":"HN","title":"Starship Caught","ko":"Starship 회수 성공","tag":"이슈","url":"https://news.ycombinator.com/item?id=51012156","score":849,"sum":["원문(Space.com 라이브)은 403으로 막혀 제목만 정리","같은 사건을 다룬 GN 요약은 아래 별도 항목 참고"]},
+    {"src":"GN","title":"SpaceX, Starship 16차 비행에서 발사탑 하나로 1단과 2단 모두 회수","ko":"Starship 16차 비행, 1단·2단 모두 회수","tag":"이슈","url":"https://news.hada.io/topic?id=39519","sum":["space.com 기사를 GN이 요약한 뉴스 (발사일 12/21)","Super Heavy는 발사 약 6분 30초 뒤 안착","Ship 43은 22시간 30분 비행, Starlink V3 24기 배치","열 차폐 타일 약 1만 9,000개 중 2개 이탈 추정"]},
+    {"src":"HN","title":"Linux on Apple Silicon M1-M6","ko":"Aurora Silicon - Apple Silicon M1~M6용 Linux 베타","tag":"오픈소스","url":"https://news.ycombinator.com/item?id=51006486","score":712,"sum":["프로젝트 공식 블로그 발표(12/22), Asahi Linux 기반","베타를 모든 사용자에게 공개, macOS 27.2 이상 필요","지원 칩 M1~M6와 MacBook Neo","자체 Vulkan 1.4·OpenGL 4.6 그래픽 드라이버 제공"]},
+    {"src":"HN","title":"Endometriosis: A cancer-like phenomenon","ko":"자궁내막증: 암과 닮은 현상","tag":"과학","url":"https://news.ycombinator.com/item?id=51006911","score":477,"sum":["IntechOpen 오픈 액세스 도서 챕터, 문헌 리뷰 성격","자궁내막증은 인구의 약 10%에 영향","암 절대위험 증가: 난소 +1.2%, 유방 +0.5%, 갑상선 +0.5%","결절 연간 성장률 +0.09mm (원문 뒷부분은 요약으로 읽음)"]},
+    {"src":"HN","title":"Bosch launches official heat pump APIs for local and remote access","ko":"Bosch, 히트펌프 공식 API 공개 (로컬·원격)","tag":"개발","url":"https://news.ycombinator.com/item?id=51005157","score":452,"sum":["Bosch 개발자 포털 소개 페이지 (공식 문서·홍보 성격)","Open Web API: 비상업용, 읽기/쓰기, 하루 1,000회 제한","Open Local API: 로컬망 읽기 전용, 인터넷 불필요","EEBus·Matter·KNX·Modbus RTU 등 인터페이스 명시"]},
+    {"src":"GN","title":"Ask HN: 업무에서 Claude 사용을 중단할 계획인가요?","ko":"Ask HN: 업무에서 Claude 사용 중단할 계획인가?","tag":"이슈","url":"https://news.hada.io/topic?id=39520","sum":["Ask HN 질문글을 GN이 옮긴 것, 댓글 의견 모음 성격","한 댓글: 근무일마다 토큰에 약 1,000달러 쓰다 지출 0으로","다른 댓글: Enterprise 사용자 5,000명 이상이라 전환 어렵다","또 다른 댓글: 구독 해지 후 Fireworks AI 오픈 웨이트로 전환"]},
+    {"src":"GN","title":"Claude Opus 5.6 API, 데이터 미보관 계약을 맺은 기업도 적용 자격 확인해야","ko":"Opus 5.6 API, 기본 30일 보관 — ZDR 자격 확인 필요","tag":"AI","url":"https://news.hada.io/topic?id=39517","sum":["Anthropic 공지를 GN이 번역·요약한 뉴스","Opus 5.6 API 입력·응답은 기본 30일 보관","ZDR 자격 없는 기업이 보관 끄면 400 오류 반환","개인 Free·Pro·Max·Ultra 플랜에는 미적용"]},
+    {"src":"GN","title":"골관절염으로 손상된 관절, 동물실험에서 주사 한 번으로 4~8주 만에 회복","ko":"골관절염 관절, 동물실험서 주사 1회로 4~8주 회복","tag":"과학","url":"https://news.hada.io/topic?id=39518","sum":["해외 기사 요약 뉴스, 연구는 4월 발표 건","CU Boulder 등 콜로라도 3개 대학 연구팀","FDA 승인 약물을 입자에 담아 수개월간 간헐 방출","ARPA-H 최대 3,350만 달러 지원, 임상은 이르면 18개월 뒤"]},
+    {"src":"GN","title":"Astra, SAT 솔버 MARK에 실험 코드 통합 요청 거절","ko":"Astra, SAT 솔버 MARK 실험 코드 통합 요청 거절","tag":"이슈","url":"https://news.hada.io/topic?id=39516","sum":["외부 글을 옮긴 개인 사례 공유 성격, 검증 정보 없음","개발자가 실험 코드를 기존 솔버에 통합해 달라 요청","ChatGPT 등과 MARK를 4개월째 개발 중이라고 서술","SAT를 다항 시간에 풀 새 접근을 떠올렸다고 주장"]},
+    {"src":"GN","title":"양성 질환인 자궁내막증은 암과 어디까지 닮았나?","ko":"자궁내막증은 암과 어디까지 닮았나","tag":"과학","url":"https://news.hada.io/topic?id=39515","sum":["IntechOpen 학술 챕터를 GN이 요약한 글","월경혈 역류는 약 90%, 자궁내막증은 약 10%","자궁내막증 시 난소암 절대위험 1.2%포인트 증가","동지중해 연구에서 진단 지연 중앙값 7년"]}
+  ]
+}
