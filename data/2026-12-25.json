@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-25",
+ "weekday": "금요일",
+ "picks": [
+  "Jensen Huang, 엔비디아도 프런티어 AI 모델 회사로 (HN 1055점)",
+  "오픈소스 AI 지지 세력, 워싱턴 규제 공방 대비 결집 (HN 860점)",
+  "네덜란드 법원, Meta 스마트 안경 판매 중단 명령 (HN 626점)"
+ ],
+ "items": [
+  {
+   "src": "HN",
+   "title": "Shellvetica",
+   "ko": "Shellvetica - 폰트 파일로 동작하는 Unix풍 OS",
+   "tag": "오픈소스",
+   "url": "https://news.ycombinator.com/item?id=51025885",
+   "score": 1330,
+   "sum": [
+    "개인 취미 프로젝트 페이지, 유희적 성격이 강한 데모",
+    "TrueType 셰이핑으로 동작하는 Unix풍 OS라고 소개",
+    "폰트 파일로만 배포, 페이지에 JavaScript 없음",
+    "20줄 이상 긴 세션은 메모리가 부족해질 수 있다고 안내"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "ko": "젠슨 황 \"엔비디아도 프런티어 AI 모델 회사 된다\"",
+   "tag": "AI",
+   "url": "https://news.ycombinator.com/item?id=51036170",
+   "score": 1055,
+   "sum": [
+    "AI 뉴스 집계 사이트(vectorwire)의 12/22자 브리핑 기사",
+    "복귀 후 첫 인터뷰(No Priors)에서 한 발언으로 보도",
+    "오픈 모델 5계열 언급: Nemotron, Cosmos, Groot 등",
+    "Mistral 5 Flash(422B)는 Nvidia 팀과 공동 사전학습했다고 함",
+    "이사회 직속 최고준법책임자를 둘 예정이라고 전함"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "ko": "오픈소스 AI 지지 세력, 워싱턴 정책 공방 대비 결집",
+   "tag": "AI",
+   "url": "https://news.ycombinator.com/item?id=51027595",
+   "score": 860,
+   "sum": [
+    "Semafor의 12/23자 단독 보도 기사",
+    "Finney Foundation 주도로 연합 구축 중, Slack 채널 개설",
+    "Hugging Face, Mozilla 등이 주요 참여자로 거론됨",
+    "TRACE Act는 적대국 모델 다운로드 이용자 신원 확인을 요구",
+    "법안에 반대하는 입장으로 연합이 움직인다고 전함"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Tell HN: Merry Christmas",
+   "ko": "Tell HN - 크리스마스 칩 멜로디 ROM 복원 덤프",
+   "tag": "하드웨어",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "score": 755,
+   "sum": [
+    "작성자가 직접 올린 크리스마스 인사 겸 텍스트 덤프 글",
+    "Ken Shirriff의 UM66T 칩 분석 글을 바탕으로 복원했다고 함",
+    "1워드 6비트: 음높이 4비트 + 길이 2비트 구조",
+    "Jingle Bells 등 캐럴 3곡의 음표 목록이 실려 있음"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "ko": "네덜란드 법원, Meta 스마트 안경 판매 중단 명령",
+   "tag": "뉴스",
+   "url": "https://news.ycombinator.com/item?id=51036098",
+   "score": 626,
+   "sum": [
+    "Reuters 원문 접근이 막혀 소송 당사자 측 글로 확인",
+    "당사자(Offlimits·The Firewall)가 쓴 자기 승소 소개 글",
+    "12/24 암스테르담 지방법원이 가처분으로 판매 금지 명령",
+    "법원이 안경 디자인이 GDPR 위반이라고 판단했다고 전함",
+    "불이행 시 1/18부터 하루 10만 유로, 상한 1,000만 유로"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Getting Started with Open Models",
+   "ko": "오픈 웨이트 모델 입문 가이드 (개인 gist)",
+   "tag": "AI",
+   "url": "https://news.ycombinator.com/item?id=50991550",
+   "score": 565,
+   "sum": [
+    "작성자 개인의 주관적 입문 가이드 (스스로 quick-and-dirty라 소개)",
+    "호스팅은 OpenRouter, 로컬 실행은 LM Studio 추천",
+    "하네스는 OpenCode부터 시작하라고 권함",
+    "에이전트 도구의 기본 권한이 느슨하니 점검하라고 경고",
+    "긴 글이라 일부만 원문으로 읽음"
+   ]
+  },
+  {
+   "src": "GN",
+   "title": "OpenAI Codex와 ChatGPT, Sound 플러그인을 거치지 않는 MIDI, 악보, 코드 기반 작곡 요청 거부",
+   "ko": "Codex·ChatGPT, MIDI·악보 작곡 요청 거부 보고",
+   "tag": "AI",
+   "url": "https://news.hada.io/topic?id=39644",
+   "sum": [
+    "GitHub 이슈(openai/codex #70477) 사용자 보고를 GN이 요약",
+    "12/23 Sound 도입 뒤 새 MIDI 파트 작곡이 거부된다는 보고",
+    "플러그인·앱을 끈 Codex CLI 0.179.0에서도 같은 거부 보고",
+    "댓글에 따르면 OpenAI 직원이 의도된 동작이라 확인(원문 미확인)"
+   ]
+  },
+  {
+   "src": "GN",
+   "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+   "ko": "AI 에이전트 샌드박스: Firecracker vs gVisor",
+   "tag": "개발",
+   "url": "https://news.hada.io/topic?id=39643",
+   "sum": [
+    "샌드박스 업체 E2B의 비교 글을 GN이 요약, 자사 서비스 홍보 성격",
+    "Firecracker는 시작 최대 125ms, VMM 메모리 최대 5MiB",
+    "gVisor는 시스템 호출 385개 중 295개를 전부·일부 구현",
+    "Firecracker v1.19.0(12/16)에 GPU VFIO 패스스루 프리뷰 포함"
+   ]
+  },
+  {
+   "src": "GN",
+   "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+   "ko": "오픈소스 AI 지지자 결집 (GN 요약)",
+   "tag": "AI",
+   "url": "https://news.hada.io/topic?id=39642",
+   "sum": [
+    "위 Semafor 기사(12/23)를 GN이 요약한 글",
+    "Finney Foundation, Hugging Face, Mozilla 등이 참여",
+    "Hugging Face CEO는 기술이 아닌 사용 사례 규제를 주장",
+    "TRACE Act는 하원 초당적 법안으로 신원 확인 의무화 내용"
+   ]
+  },
+  {
+   "src": "GN",
+   "title": "Warn HN: Vultr 서버 한 대에 사흘째 접속 불가, 고객 지원팀은 묵묵부답",
+   "ko": "Vultr 서버 사흘째 접속 불가, 지원팀 무응답",
+   "tag": "개발",
+   "url": "https://news.hada.io/topic?id=39641",
+   "sum": [
+    "개인 이용자의 장애 경험담(Warn HN)을 GN이 요약",
+    "운영 서버 약 5대 중 1대가 DHCP로 IP를 못 받는다고 함",
+    "싱가포르 리전 유지보수 탓이라는 건 작성자 추측",
+    "티켓에 사흘간 답이 없고 요금은 계속 청구됐다고 주장"
+   ]
+  },
+  {
+   "src": "GN",
+   "title": "AMD RDNA3 GPU용 Metal 드라이버를 갖춘 Arm 해킨토시",
+   "ko": "Arm 해킨토시에서 AMD GPU Metal 구동",
+   "tag": "하드웨어",
+   "url": "https://news.hada.io/topic?id=39640",
+   "sum": [
+    "Jeff Geerling 블로그 실험기를 GN이 요약한 글",
+    "Ampere Altra Max 128코어 머신에서 macOS 27 부팅",
+    "HPL: macOS 126코어 1,658 vs Linux 128코어 1,652 GFLOPS",
+    "Apple 공식 지원 없고 SIP를 꺼야 하며 일부 앱은 미동작"
+   ]
+  },
+  {
+   "src": "GN",
+   "title": "Home Assistant의 SmartThings 연동에 유료 API 요금제 도입 - 무엇이 바뀌고 어떻게 해야 하나",
+   "ko": "Home Assistant SmartThings 연동, 유료 API 요금제 도입",
+   "tag": "개발",
+   "url": "https://news.hada.io/topic?id=39639",
+   "sum": [
+    "삼성 SmartThings 커뮤니티 공지를 GN이 요약한 글",
+    "개인 사용자는 12/15부터 유료 Developer Plan 필수",
+    "계정당 월 10만 회 API 호출, 최대 10개 OAuth 앱 허용",
+    "재설정: 업데이트 후 연동 삭제·재추가, 24시간 PAT 입력"
+   ]
+  }
+ ]
+}
