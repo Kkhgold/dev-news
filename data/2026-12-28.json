@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-28",
+ "weekday": "월요일",
+ "picks": [
+  "AI 기업 부도 대비 비용(CDS) 사상 최고 (긱뉴스)",
+  "GPU에서 JSON 파싱하는 알고리즘 (HN 424점)",
+  "코딩 에이전트엔 Bash 하나면 충분하다는 실험 (긱뉴스)"
+ ],
+ "items": [
+  {
+   "src": "HN",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "ko": "사다리 걷어차기, 미래 잠그기 (블로그 의견글)",
+   "tag": "AI",
+   "url": "https://news.ycombinator.com/item?id=51074546",
+   "score": 870,
+   "sum": [
+    "개인 블로그 의견 글, 2026-12-27 게시",
+    "Flock 카메라가 알려진 것만 200회 넘게 남용됐다고 씀",
+    "Anthropic이 Amazon 대상 에이전트 접근을 막은 사례 언급",
+    "LLM은 검토·피드백에만 쓰고 글 작성엔 안 쓴다고 밝힘"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "ko": "임의 도형을 겹치지 않는 꽃무늬로 채우기",
+   "tag": "연구",
+   "url": "https://news.ycombinator.com/item?id=51065904",
+   "score": 582,
+   "sum": [
+    "MIT 미디어랩 연구 프로젝트 소개 페이지",
+    "임의 도형을 겹침 없는 꽃·잎 패턴으로 채우는 알고리즘",
+    "요소는 잎, 꽃, 꽃봉오리, 떨어진 꽃잎 4가지",
+    "Dither 언어로 작성, 폰트 변환·Bad Apple 프레임 사례 제시"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "New Collision Attacks on SHA-512",
+   "ko": "SHA-512 신규 충돌 공격",
+   "tag": "보안",
+   "url": "https://news.ycombinator.com/item?id=51072633",
+   "score": 526,
+   "sum": [
+    "IACR ePrint 논문 링크 (eprint 2026/3595)",
+    "원문 접근이 막혀(403) 제목만 정리"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Japan's word of the year is 'gyurareru'",
+   "ko": "일본 올해의 말 'gyurareru'",
+   "tag": "AI",
+   "url": "https://news.ycombinator.com/item?id=51072023",
+   "score": 492,
+   "sum": [
+    "Nippon.com 뉴스 기사 (영문판 2026-12-17)",
+    "산세이도가 2026년 올해의 말로 ギュられる 선정",
+    "쇼가쿠칸 올해의 말은 〇〇疲れ, 독자 변형 31가지",
+    "산세이도는 12월 1일 발표 행사를 열었음"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Asahi Linux Progress Linux 7.4",
+   "ko": "Asahi Linux 7.4 진행 보고서",
+   "tag": "오픈소스",
+   "url": "https://news.ycombinator.com/item?id=51072336",
+   "score": 437,
+   "sum": [
+    "Asahi Linux 공식 블로그 진행 보고서 (12/27)",
+    "TAS2770 클록 에지 패치가 Linux 7.4에 병합됨",
+    "스피커 96kHz, 헤드셋 잭 192kHz 재생 지원 활성화",
+    "2026년 주요 성과로 M3 지원, 하드웨어 비디오 디코딩 꼽음"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "ko": "GPU에서 JSON을 파싱하는 알고리즘",
+   "tag": "개발",
+   "url": "https://news.ycombinator.com/item?id=51075712",
+   "score": 424,
+   "sum": [
+    "개인 기술 블로그 시리즈 1편 (12/27)",
+    "문자열 상태를 Outside/Inside/Escaped 3상태로 정의",
+    "상태 전이를 병렬 prefix scan으로 계산하는 방식 설명",
+    "Rust 라이브러리 pleasant로 구현, 벤치마크는 후속편 예정"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "AI 기업의 채무불이행에 대비하는 비용이 사상 최고치로 급등",
+   "ko": "AI 기업 부도 대비 비용 사상 최고",
+   "tag": "AI",
+   "url": "https://news.hada.io/topic?id=39822",
+   "score": 0,
+   "sum": [
+    "FT 기사를 GeekNews가 요약한 글 (원문 미확인)",
+    "Oracle 5년물 CDS 프리미엄이 420bp 넘었다가 소폭 하락",
+    "CoreWeave 5년물 CDS는 11월 말 1,400bp 넘었다고 함",
+    "하이퍼스케일러 CDS 주간 거래액이 전년의 6배 초과"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "10년간 100만 달러 넘게 번 내가 인디 해킹을 떠나는 이유",
+   "ko": "인디 해커 10년, 100만 달러 벌고 떠나는 이유",
+   "tag": "커리어",
+   "url": "https://news.hada.io/topic?id=39821",
+   "score": 0,
+   "sum": [
+    "개인 에세이를 GeekNews가 요약한 글 (원문 미확인)",
+    "연 30만 달러 넘던 수입이 2026년 약 6만 5천 달러로 감소",
+    "SaaS Pegasus 연 매출은 정점 대비 80% 감소",
+    "올해 업무 시간 절반 넘게 AI 에이전트 개발에 씀"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "IBM OS/2 2.x에 포함된 Windows 3.1 소스 코드 유출",
+   "ko": "OS/2 2.x 포함 Windows 3.1 소스 유출",
+   "tag": "보안",
+   "url": "https://news.hada.io/topic?id=39820",
+   "score": 0,
+   "sum": [
+    "OSNews 기사를 GeekNews가 요약한 글 (원문 미확인)",
+    "연휴에 Windows 3.1 소스 CD 이미지가 인터넷 아카이브에 게시",
+    "Microsoft의 공식 공개가 아닌 유출 사례라고 함",
+    "OS/2 VDM에서 여러 Windows 3.x와 MS-DOS 동시 실행 가능"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+   "ko": "코딩 에이전트 파일 작업엔 Bash면 충분",
+   "tag": "AI",
+   "url": "https://news.hada.io/topic?id=39819",
+   "score": 0,
+   "sum": [
+    "실험 블로그를 GeekNews가 요약한 글 (원문 미확인)",
+    "GPT·Claude 모델 4개가 Bash만으로 120회 모두 과제 통과",
+    "Bash만 쓰면 10개 과제 모두 입력 토큰 20~38% 감소",
+    "8주간 Claude Code 기록 분석 결과를 근거로 제시"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "토요타, 전기차용 전고체 배터리 2027~2028년 출시 계획 재확인",
+   "ko": "토요타 전고체 배터리 2027~28년 출시 재확인",
+   "tag": "하드웨어",
+   "url": "https://news.hada.io/topic?id=39818",
+   "score": 0,
+   "sum": [
+    "Electrek 기사를 GeekNews가 요약한 글 (원문 미확인)",
+    "2027~2028년 출시 목표 재확인, 양산은 2030년 무렵 예상",
+    "1회 충전 1,200km·10분 충전은 2023년 발표 내용",
+    "Idemitsu(전해질), Sumitomo Metal Mining(양극재)와 협력"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "대변 속 세균을 분석해 대장암 환자의 90%를 찾아낸 머신러닝 모델",
+   "ko": "대변 속 세균 분석 ML, 대장암 환자 90% 식별",
+   "tag": "과학",
+   "url": "https://news.hada.io/topic?id=39817",
+   "score": 0,
+   "sum": [
+    "ScienceDaily 보도자료를 GeekNews가 요약한 글 (원문 미확인)",
+    "제네바대 모델이 대변 세균 정보만으로 환자 90% 식별",
+    "대장내시경 검출률 94%, 특이도는 자료에 없음",
+    "논문은 2025년 Cell Host & Microbe 게재, 임상시험 준비 중"
+   ]
+  }
+ ]
+}
