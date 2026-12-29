@@ -110,7 +110,7 @@ def kakao_text(d):
         if len(head + lines + line + tail) > 195:
             break
         lines += line
-    return head + lines + tail
+    return tail + "\n" + head + lines.rstrip("\n")
 
 
 def main():

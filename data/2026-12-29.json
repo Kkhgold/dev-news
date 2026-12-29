@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-29",
+ "weekday": "화요일",
+ "picks": [
+  "Claude Desktop 'Umber Finch' 모듈 검사 도구 공개 (HN 522점)",
+  "FastAPI에 MCP 서버 기능 내장 (긱뉴스)",
+  "UPDATE 순서만 바꿔 중복 요청 막기 (긱뉴스)"
+ ],
+ "items": [
+  {
+   "src": "HN",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "ko": "Anthropic 엔지니어가 Claude Desktop 트로이목마를 인정했다는 주장 (X 게시글)",
+   "tag": "보안",
+   "url": "https://news.ycombinator.com/item?id=51080837",
+   "score": 2833,
+   "sum": [
+    "원문 접근이 막혀 제목만 정리",
+    "X(트위터) 게시글 링크, 로그인/유료 벽으로 본문 확인 불가",
+    "제목의 주장은 검증되지 않음"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "ko": "Anthropic이 연구자 작업을 가져가고 계정을 정지한다는 의혹 (X 게시글)",
+   "tag": "AI",
+   "url": "https://news.ycombinator.com/item?id=51086611",
+   "score": 1753,
+   "sum": [
+    "원문 접근이 막혀 제목만 정리",
+    "X(트위터) 게시글 링크, 본문 확인 불가",
+    "제목이 물음표로 끝나는 의혹 제기 형식"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Time to DeClaude",
+   "ko": "DeClaude — Claude 해지 권유 캠페인·논란 추적 사이트",
+   "tag": "AI",
+   "url": "https://news.ycombinator.com/item?id=51093837",
+   "score": 900,
+   "sum": [
+    "Anthropic 무관 독립 사이트, AI 보조 요약으로 운영",
+    "Claude 해지·타 도구 이전을 권하는 캠페인 성격",
+    "레딧 집계: 사전학습 연구 제한 반대 291, 찬성 8",
+    "1~6월 투명성 보고서 계정 정지 1,140만 건 인용"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "US launches airstrikes on Cuba",
+   "ko": "미국, 쿠바 공습 개시 (AP 기사)",
+   "tag": "사회",
+   "url": "https://news.ycombinator.com/item?id=51083354",
+   "score": 837,
+   "sum": [
+    "원문 접근이 막혀 제목만 정리",
+    "AP 통신 기사 링크, 자동 수집 차단",
+    "개발 외 국제 뉴스"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Claymation with Three.js",
+   "ko": "Three.js로 만드는 클레이 애니메이션 키트",
+   "tag": "오픈소스",
+   "url": "https://news.ycombinator.com/item?id=51090336",
+   "score": 551,
+   "sum": [
+    "코딩 에이전트용 스킬 포함 three.js 점토 키트(MIT)",
+    "모든 형태를 코드로 생성, 외부 모델·영상 AI 미사용",
+    "초당 12포즈, 장면당 에이전트 3~21분 소요",
+    "Node 22.20+·ffmpeg 필요, 브라우저 빌드 약 210KB"
+   ]
+  },
+  {
+   "src": "HN",
+   "title": "Check if Claude's trojan ran on your device",
+   "ko": "Claude Desktop 'Umber Finch' 모듈 실행 여부 검사 도구",
+   "tag": "보안",
+   "url": "https://news.ycombinator.com/item?id=51093851",
+   "score": 522,
+   "sum": [
+    "개인 제작 Python 검사 스크립트, Anthropic과 무관",
+    "12/15~28 배포된 숨은 기기검사 모듈 흔적을 확인",
+    "파일만 읽고 네트워크 미사용, Python 3.9+",
+    "19.39161.8·20.3155.2에서 제거됐다고 기재"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가",
+   "ko": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가 (공식 튜토리얼)",
+   "tag": "개발",
+   "url": "https://news.hada.io/topic?id=39898",
+   "score": 0,
+   "sum": [
+    "FastAPI 공식 튜토리얼 요약, app.mcp()로 /mcp 생성",
+    "fastapi[standard,mcp] 설치 시 FastMCP 포함",
+    "기본은 누구나 도구 호출 가능, FastAPI 의존성 미적용",
+    "보호하려면 app.mcp(auth=...)로 인증 제공자 지정"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "Fraude - Anthropic 논란을 기록한 '수치의 전당'",
+   "ko": "Fraude — Anthropic 논란 기록 아카이브 사이트",
+   "tag": "AI",
+   "url": "https://news.hada.io/topic?id=39897",
+   "score": 0,
+   "sum": [
+    "2023.10~2026.12 Anthropic 논란 52건 기록 사이트",
+    "1차 출처 26건, 커뮤니티 제보 26건으로 구성",
+    "25년 하반기 145만 계정 차단, 이의 수용 약 3.3%",
+    "Bartz 저작권 소송 15억 달러 합의 기금 인용"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "자신을 대체할 AI에 커널 개발을 가르치는 DeepSeek 엔지니어의 속내",
+   "ko": "DeepSeek 커널 엔지니어의 개인 에세이",
+   "tag": "AI",
+   "url": "https://news.hada.io/topic?id=39896",
+   "score": 0,
+   "sum": [
+    "DeepSeek 엔지니어 개인 에세이 번역 요약(의견글)",
+    "2025년 4월 입사, V4.1 핵심 어텐션 커널 개발",
+    "화웨이 GPU에서 수동 최적화로 MFU 95% 이상",
+    "2027년 재귀적 자기개선으로 사람이 병목된다고 전망"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "SELECT FOR UPDATE 없이, UPDATE 위치만 바꿔서 중복 요청 막기",
+   "ko": "UPDATE 순서만 바꿔 중복 요청 막기 (개발 경험글)",
+   "tag": "개발",
+   "url": "https://news.hada.io/topic?id=39895",
+   "score": 0,
+   "sum": [
+    "슬랙 연차 앱에서 승인 더블클릭 시 이중 차감 발견",
+    "status만 읽어 확인하면 동시 요청이 둘 다 통과",
+    "UPDATE ... WHERE status='pending'을 먼저 실행",
+    "영향 행 1이면 진행, 0이면 처리됨; 합계 규칙은 락 필요"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "체스를 다섯 판씩 둬 보니 Astra는 2승, Fable은 전패",
+   "ko": "LLM과 체스 5판씩: Astra 2승, Fable 전패 (개인 실험)",
+   "tag": "AI",
+   "url": "https://news.hada.io/topic?id=39894",
+   "score": 0,
+   "sum": [
+    "FIDE 약 2100 저자의 개인 체스 실험 글",
+    "Astra 6.2는 2승 3패, Fable 5.2는 5전 전패",
+    "불법 수·형식 위반: Astra 1판, Fable 5판 모두",
+    "저자 주관 추정 레이팅 Astra 약 1900, Fable 1000 미만"
+   ]
+  },
+  {
+   "src": "긱뉴스",
+   "title": "2027년에는 어떤 작품이 퍼블릭 도메인에 들어갈까?",
+   "ko": "2027년 퍼블릭 도메인에 들어가는 작품들",
+   "tag": "문화",
+   "url": "https://news.hada.io/topic?id=39893",
+   "score": 0,
+   "sum": [
+    "Public Domain Review 연례 특집 요약",
+    "미국: 1931년 발표 영화·책이 2027.1.1 공개",
+    "사후 70년 국가는 1956년, 50년 국가는 1976년 사망자",
+    "전 세계 공통 퍼블릭 도메인은 없다고 설명"
+   ]
+  }
+ ]
+}
