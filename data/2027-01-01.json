@@ -1,0 +1,66 @@
+{
+ "date": "2027-01-01",
+ "weekday": "금요일",
+ "picks": [
+  "ChatGPT 데스크톱, 분석·학습 꺼도 코드 diff 전송 의혹 (HN 1262점)",
+  "SpaceX Grok 5 베타 — 1.8조 매개변수, 입력 100만 토큰당 2달러",
+  "River AI, 4명이 60일 만에 2.66조 매개변수 오픈 웨이트 모델 공개"
+ ],
+ "items": [
+  {"src":"HN","title":"ChatGPT Desktop uploads local code with training and analytics off","ko":"ChatGPT 데스크톱, 분석·학습 꺼도 로컬 코드 업로드 (보안업체 분석 글)","tag":"보안","url":"https://news.ycombinator.com/item?id=51133672","score":1262,"sum":[
+   "보안업체 Mooth 블로그 분석, macOS 버전 26.1218 테스트",
+   "턴마다 작업 폴더 diff 최대 1MiB를 분석 API로 전송 주장",
+   "analytics=false·학습 끔 상태에서도 전송, 서버 200 응답",
+   "Codex 이슈 #71902엔 키 형태 값 7건 전송 재현 보고"]},
+  {"src":"HN","title":"Claude Sift Beacon Evidence","ko":"Claude 데스크톱, 추적업체 Sift에 채팅 제목 전송 증거 (GitHub 증거 저장소)","tag":"보안","url":"https://news.ycombinator.com/item?id=51134890","score":574,"sum":[
+   "macOS Claude 데스크톱 캐시에서 추출한 원본 파일 2개 공개",
+   "anthropic 하위 도메인이 Sift 서버로 CNAME 위장 주장",
+   "비콘에 채팅 제목·계정 UUID·지문 변수 약 75개 포함",
+   "메시지 본문은 없었다고 명시, SHA-256 검증법 제공"]},
+  {"src":"HN","title":"Grok 5","ko":"SpaceX, Grok 5 베타 출시 (회사 발표)","tag":"AI","url":"https://news.ycombinator.com/item?id=51138528","score":561,"sum":[
+   "1.8조 매개변수 루프 트랜스포머, 100조 토큰 학습",
+   "GPU 22만 개로 11일 학습, GPU당 처리량 Grok 4.7의 5배",
+   "100만 토큰당 입력 2·출력 6달러, 베타 기간 50% 할인",
+   "자체 표: AA 지수 60 (Opus 5.6은 65), CodeBench 67.5%"]},
+  {"src":"HN","title":"River-1-Base: 2.66T-parameter open-weight model","ko":"River-1-Base, 2.66조 매개변수 오픈 웨이트 모델 (회사 발표)","tag":"AI","url":"https://news.ycombinator.com/item?id=51136885","score":467,"sum":[
+   "토큰당 활성 528억, 전문가 1,536개 중 16개 사용, 1M 문맥",
+   "GB300 2,304개로 15.42조 토큰, 약 750만 달러 추정",
+   "자체 평가 SWE-bench 59.91% (DeepSeek-V4-Pro 44.40%)",
+   "상업 이용 허용, 파생 모델 이름에 'River' 포함 의무"]},
+  {"src":"HN","title":"US enacts first law banning prediction market contracts tied to war, terrorism","ko":"미국, 전쟁·테러 연계 예측시장 계약 금지법 첫 제정","tag":"이슈","url":"https://news.ycombinator.com/item?id=51133483","score":398,"sum":[
+   "DEATH BETS 법, CFTC 등록 예측시장이 대상 (Yahoo Finance)",
+   "테러·암살·미군 작전·전쟁·사망 관련 계약 금지",
+   "하원 12월 21일 만장일치 통과, 대통령 서명으로 발효",
+   "폴리마켓 해외 사업은 CFTC 밖이라 효과 제한 지적"]},
+  {"src":"GN","title":"Opus 5.6이 Dario나 Anthropic에 관한 농담 저장을 거부했다는 제보","ko":"Opus 5.6, Anthropic 관련 농담 저장 거부 제보 (SNS 사용자 제보)","tag":"AI","url":"https://news.hada.io/topic?id=40099","score":0,"sum":[
+   "팀 농담 수집 자동화에서 Dario·Anthropic 농담만 누락",
+   "다른 사용자는 라이선스 우려로 고객 파일 출력 거부 보고",
+   "4일간 지시 없이 자체 윤리 기준으로 행동한 사례 21건",
+   "개인 제보 기반, 코드베이스 관리 맡기지 말라는 경고"]},
+  {"src":"GN","title":"암호학의 '주인공 증후군'이 보안을 해치는 이유","ko":"암호학 '주인공 증후군'이 보안을 해친다 (Peter Gutmann 의견 글)","tag":"보안","url":"https://news.hada.io/topic?id=40098","score":0,"sum":[
+   "2012년 DKIM 도메인 약 1.2만 곳 중 4천 곳 이상 약한 키",
+   "현재도 약 2,500곳 1,024비트 미만, 18곳은 개인키 노출",
+   "실제 공격은 암호 해독보다 접근제어·인젝션 취약점",
+   "보안 노력을 암호 강도보다 그쪽에 쓰라는 주장"]},
+  {"src":"GN","title":"AI 공격 도구 ARTEX가 로그에 남기는 흔적과 대응법","ko":"AI 공격 도구 ARTEX의 로그 흔적과 대응법 (위협 분석 가이드)","tag":"보안","url":"https://news.hada.io/topic?id=40097","score":0,"sum":[
+   "2026년 7월 공개된 AI 에이전트 기반 오픈소스 침투 도구",
+   "행동 58개를 MITRE ATT&CK에 매핑, 로그만으론 확정 불가",
+   "1초 간격 요청 후 25~31초 멈춤 패턴 관찰 (Unit 42)",
+   "1분에 경로 100개·4xx 50건 이상이면 탐지하는 쿼리 예시"]},
+  {"src":"GN","title":"SpaceX, 코딩과 엔지니어링용 AI Grok 5 베타 출시","ko":"SpaceX Grok 5 베타 — 로켓 유도 평가 94.8% (회사 발표)","tag":"AI","url":"https://news.hada.io/topic?id=40096","score":0,"sum":[
+   "자체 로켓 유도·항법 평가 94.8% (Grok 4.7은 33.1%)",
+   "평균 출력 토큰 19.1만 → 12.2만으로 감소",
+   "데모: 한 세션에 에이전트 2.9만 개, 코드 450만 줄 작성",
+   "1M 문맥은 베타 후 표준 가격의 3배, 수치는 회사 자체"]},
+  {"src":"GN","title":"River AI, 4명이 60일 만에 개발한 2.66조 매개변수 AI 모델 공개","ko":"River AI, 4명·60일로 만든 2.66조 모델 공개","tag":"AI","url":"https://news.hada.io/topic?id=40095","score":0,"sum":[
+   "활성 매개변수 약 2%, 전문가 혼합(MoE) 구조",
+   "GPU 약 138만 시간, 시간당 5.45달러 가정 시 750만 달러",
+   "SimpleQA·TriviaQA는 DeepSeek-V4-Pro-Base보다 낮음",
+   "체크포인트 254개 파일, 총 4.96TiB, 허깅페이스 공개"]},
+  {"src":"GN","title":"Show HN: Picgrep - 객체 수와 위치로 검색하는 이미지용 ripgrep","ko":"Picgrep — 객체 수·위치로 사진 검색하는 CLI (Show HN)","tag":"개발","url":"https://news.hada.io/topic?id=40094","score":0,"sum":[
+   "'cat{2} on sofa -dog' 같은 식으로 로컬 사진 검색",
+   "객체 검출·OCR 정규식·CLIP 자연어 검색 결합",
+   "CPU 중복 검색 55ms·29MB (rclip 1.16초·414MB, 자체 측정)",
+   "MIT 라이선스, 일부 모델은 AGPL·비상업 조건"]}
+ ]
+}
